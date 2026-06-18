@@ -1,0 +1,1 @@
+PokeHaven Frontier modpack files — content-addressed by sha1, served to the launcher via the "modpack" release.
